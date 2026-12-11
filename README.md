@@ -103,6 +103,10 @@ The dashboard includes:
 - A/B testing results
 - Business recommendation
 
+### Dashboard Preview
+
+![Power BI Dashboard](screenshots/power-bi-dashboard.png)
+
 [View Power BI Dashboard (PDF)](AB_Testing_Dashboard.pdf)
 
 ## Business Recommendation
@@ -120,6 +124,8 @@ Retain the existing webpage until further testing provides sufficient statistica
 
 ```text
 ab-testing-ecommerce-conversion/
+├── screenshots/
+│   └── power-bi-dashboard.png
 ├── AB_Testing_Analysis.ipynb
 ├── AB_Testing_Dashboard.pdf
 ├── README.md
